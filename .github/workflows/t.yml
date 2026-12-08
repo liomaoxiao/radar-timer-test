@@ -1,0 +1,5 @@
+name: 计时测试
+on:/n  schedule:/n    - cron: "*/5 * * * *"
+  workflow_dispatch:/npermissions:/n  contents: read
+jobs:/n  t:/n    runs-on: ubuntu-latest
+    steps:/n      - run: echo "fired $(date -u)"
